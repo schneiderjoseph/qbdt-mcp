@@ -1,0 +1,41 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+config/qbdt-mcp.local.json
+config/*.local.json
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Runtime artifacts
+logs/*
+!logs/.gitkeep
+backups/*
+!backups/.gitkeep
+*.qbw
+*.qbb
+*.ND
+*.TLG
+*.DSN
+*.jsonl
+
+# IDE / OS
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# PowerShell
+*.pssc.bak
+Export-Clixml*.xml
+temp/
+tmp/

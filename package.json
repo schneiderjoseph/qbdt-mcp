@@ -1,0 +1,36 @@
+{
+  "name": "qbdt-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for QuickBooks Desktop (QBXML) — safe read/write tools for AI agents",
+  "type": "module",
+  "bin": {
+    "qbdt-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "bridge",
+    "powershell",
+    "config/qbdt-mcp.example.json",
+    "examples"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "bridge:test": "tsx scripts/bridge-test.ts"
+  },
+  "engines": {
+    "node": ">=20.3"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.3.1",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.3.1",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  }
+}

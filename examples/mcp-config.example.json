@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "qbdt-mcp": {
+      "command": "npx",
+      "args": ["tsx", "C:/absolute/path/to/qbdt-mcp/src/index.ts"],
+      "env": {}
+    }
+  }
+}

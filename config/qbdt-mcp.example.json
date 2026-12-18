@@ -1,0 +1,14 @@
+{
+  "appName": "qbdt-mcp",
+  "qbxmlVersion": "16.0",
+  "connectionType": "localQBD",
+  "defaultMode": "ReadOnly",
+  "auditLogPath": "logs\\audit.jsonl",
+  "backupDir": "backups",
+  "requireConfirmForWrite": true,
+  "backupBeforeWrite": true,
+  "companySearchPaths": [
+    "C:\\Users\\Public\\Documents\\Intuit\\QuickBooks\\Company Files",
+    "%USERPROFILE%\\Documents\\Intuit\\QuickBooks\\Company Files"
+  ]
+}

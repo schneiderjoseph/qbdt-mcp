@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?qbxml version="16.0"?>
+<QBXML>
+  <QBXMLMsgsRq onError="continueOnError">
+    <CompanyQueryRq requestID="1"/>
+    <HostQueryRq requestID="2"/>
+  </QBXMLMsgsRq>
+</QBXML>

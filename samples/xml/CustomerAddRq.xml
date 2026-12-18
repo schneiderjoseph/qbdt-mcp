@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?qbxml version="16.0"?>
+<QBXML>
+  <QBXMLMsgsRq onError="stopOnError">
+    <CustomerAddRq requestID="1">
+      <CustomerAdd>
+        <Name>Sample Customer</Name>
+        <CompanyName>Sample Customer LLC</CompanyName>
+        <FirstName>Sam</FirstName>
+        <LastName>Ple</LastName>
+        <BillAddress>
+          <Addr1>123 Main St</Addr1>
+          <City>Austin</City>
+          <State>TX</State>
+          <PostalCode>78701</PostalCode>
+          <Country>US</Country>
+        </BillAddress>
+        <Phone>555-0100</Phone>
+        <Email>sample@example.com</Email>
+      </CustomerAdd>
+    </CustomerAddRq>
+  </QBXMLMsgsRq>
+</QBXML>
